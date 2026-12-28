@@ -1,0 +1,20 @@
+<svg viewBox="0 0 820 168" width="820" height="168" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(227, 27, 35, 0.09)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E31B23" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#E31B23" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E31B23" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="819" height="167" rx="10" fill="#120C0D" stroke="#30363D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="819" height="167" rx="10" fill="url(#grid-dark)"/>
+  <rect x="0" y="0" width="4" height="168" fill="#E31B23"/>
+  <text x="784" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8B949E">[City, India]</text>
+  <text x="36" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#E6EDF3">[Your Name]</text>
+  <text x="36" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Interfaces, 3D web apps &amp; developer tools.</text>
+  <rect x="36" y="134" width="540" height="2" rx="1" fill="url(#bar-dark)"/>
+  <text x="784" y="137" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#E31B23">&#8599; Portfolio</text>
+</svg>
