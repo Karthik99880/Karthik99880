@@ -3,12 +3,12 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-      <img alt="Karthik99880 header banner" src="./assets/header-dark.svg" width="100%">
+      <img alt="Karthik99880 Trainer Card" src="./assets/header-dark.svg" width="100%">
     </picture>
   </a>
 </p>
 
-### Selected Work
+### Current Party
 
 <table>
   <tr>
@@ -61,7 +61,15 @@
   </tr>
 </table>
 
-### Systems & Tools
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img alt="" src="./assets/divider-dark.svg" width="100%">
+  </picture>
+</p>
+
+### PC Box · Systems & Tools
 
 | Repository | What it does | Stack |
 | :--- | :--- | :--- |
@@ -70,9 +78,13 @@
 | **[Server](https://github.com/Karthik99880/Server)** | AES-encrypted client-server messaging application | `Java` |
 | **[CodeForces-Solutions](https://github.com/Karthik99880/CodeForces-Solutions)** | Competitive programming solutions & practice archive | `Java` |
 
-### Stack
+### Moveset
 
 `TypeScript` · `JavaScript` · `React` · `Vite` · `Three.js` · `Tailwind CSS` · `Python` · `Java` · `Docker` · `Vercel`
+
+### Side Quests
+- Currently playing: **[Game / Region]**
+- Go-to team: **Liverpool FC** · **Mercedes-AMG F1** · **[Favorite Pokémon]**
 
 ---
 
